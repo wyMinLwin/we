@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" href="%sveltekit.assets%/favicon.ico" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+		<!-- PWA Meta Tags -->
+		<meta name="theme-color" content="#ff69b4" />
+		<meta
+			name="description"
+			content="A romantic todo app for couples to share their love and tasks"
+		/>
+		<meta name="keywords" content="romantic, todo, couples, love, tasks, productivity" />
+		<meta name="author" content="WE" />
+
+		<!-- Apple PWA Meta Tags -->
+		<meta name="apple-mobile-web-app-capable" content="yes" />
+		<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+		<meta name="apple-mobile-web-app-title" content="WE" />
+		<link rel="apple-touch-icon" href="%sveltekit.assets%/apple-touch-icon.png" />
+
+		<!-- Microsoft PWA Meta Tags -->
+		<meta name="msapplication-TileColor" content="#ff69b4" />
+		<meta name="msapplication-config" content="%sveltekit.assets%/browserconfig.xml" />
+
+		<!-- PWA Manifest -->
+		<link rel="manifest" href="%sveltekit.assets%/manifest.json" />
+
+		<title>WE</title>
+		%sveltekit.head%
+	</head>
+	<body
+		data-sveltekit-preload-data="hover"
+		class="min-h-screen bg-gradient-to-br from-pink-50 via-rose-50 to-red-50"
+	>
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>

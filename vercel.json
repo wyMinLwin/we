@@ -1,0 +1,19 @@
+{
+	"build": {
+		"env": {
+			"NODE_ENV": "production"
+		}
+	},
+	"env": {
+		"DATABASE_URL": "libsql://romantic-todos-wyminlwin.aws-ap-northeast-1.turso.io",
+		"DATABASE_AUTH_TOKEN": "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhIjoicnciLCJpYXQiOjE3NTM5OTkxODIsImlkIjoiZDJlZjAzNjctODY4Ny00NTE2LTgzM2MtMjNhZjkyMTE5NzVmIiwicmlkIjoiNTc5MTQ4ZGEtNmVjYS00NzE4LTg2ZTEtZWEyYjlhZDM4NWM0In0.dBrIpAVC9WEl--UVnuY4hcbldjUTL96PYpJ1yuAFCuEgy-0Q65nJgzQTIWhSsTOETFe6lAEFKGtj5ROja1PHAg",
+		"USER1_USERNAME": "mg",
+		"USER1_PASSWORD": "may4",
+		"USER1_DISPLAY_NAME": "Mg",
+		"USER1_AVATAR_COLOR": "#ff69b4",
+		"USER2_USERNAME": "mama",
+		"USER2_PASSWORD": "may4",
+		"USER2_DISPLAY_NAME": "Mama",
+		"USER2_AVATAR_COLOR": "#ff1493"
+	}
+}
